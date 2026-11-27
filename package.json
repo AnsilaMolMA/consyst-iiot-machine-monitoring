@@ -1,0 +1,22 @@
+{
+  "name": "consyst-iiot-machine-monitoring-dashboard",
+  "version": "1.0.0",
+  "description": "Industrial IoT Machine Monitoring Dashboard - Full Stack Assessment",
+  "private": true,
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "iiot",
+    "react",
+    "redux-toolkit",
+    "express",
+    "vite",
+    "dashboard"
+  ]
+}

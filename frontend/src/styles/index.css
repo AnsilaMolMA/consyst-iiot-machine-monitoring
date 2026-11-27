@@ -1,0 +1,87 @@
+﻿/* ==========================================================================
+   IIoT Dashboard - Industrial SCADA Styling Tokens & Reset
+   ========================================================================== */
+
+:root {
+  /* Color Palette - Industrial Dark Theme */
+  --bg-primary: #0b0f19;
+  --bg-secondary: #111827;
+  --bg-card: #141c2e;
+  --bg-card-hover: #1a243b;
+  --bg-input: #0f172a;
+  
+  /* Borders */
+  --border-subtle: #1e293b;
+  --border-focus: #3b82f6;
+  
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  
+  /* Status Colors */
+  --color-running: #10b981; /* Green */
+  --color-running-bg: rgba(16, 185, 129, 0.12);
+  --color-running-border: rgba(16, 185, 129, 0.35);
+
+  --color-idle: #f59e0b; /* Yellow / Amber */
+  --color-idle-bg: rgba(245, 158, 11, 0.12);
+  --color-idle-border: rgba(245, 158, 11, 0.35);
+
+  --color-fault: #ef4444; /* Red */
+  --color-fault-bg: rgba(239, 68, 68, 0.14);
+  --color-fault-border: rgba(239, 68, 68, 0.45);
+  --color-fault-glow: rgba(239, 68, 68, 0.25);
+
+  /* Accents */
+  --accent-blue: #3b82f6;
+  --accent-blue-hover: #2563eb;
+  
+  /* Layout & Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.6);
+  --shadow-fault: 0 0 20px rgba(239, 68, 68, 0.2);
+
+  /* Font Families */
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input {
+  font-family: inherit;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
