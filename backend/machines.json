@@ -10,7 +10,7 @@
   {
     "id": "M-102",
     "name": "Hydraulic Press",
-    "status": "idle",
+    "status": "fault",
     "temperature": 92,
     "vibration": 6.8,
     "lastUpdated": "2026-11-27T06:22:07.232Z"
