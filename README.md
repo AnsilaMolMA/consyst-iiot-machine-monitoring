@@ -174,6 +174,10 @@ With additional development time, I would:
 ## 8. AI Usage Disclosure
 
 In compliance with the assessment guidelines:
-- AI-assisted pair programming was utilized during this assessment for code scaffolding, Redux Toolkit architecture design, test cases verification, and CSS styling optimization.
-- All code, business logic, endpoints, input validations, and state synchronization were verified and audited against the assessment specifications.
+
+- Google Antigravity (Gemini) was used as an AI-assisted development tool for code scaffolding, Redux Toolkit architecture, debugging, test verification, and CSS    styling.
+
+- ChatGPT was used for technical guidance, understanding implementation concepts, and troubleshooting.
+
+- The generated code and application functionality were reviewed and tested against the assessment requirements.
 
